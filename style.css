@@ -1,0 +1,87 @@
+#container {
+    position: relative;
+    width: 100vw;
+    height: 7vw;
+    border: 1px green solid;
+    background-color: #00237F;
+    padding: 5px;
+}
+
+#textContainer {
+    position: absolute;
+    top: 5%; bottom: 0;
+    left: 12%; right: 0;
+}
+
+#links {
+    position: absolute;
+    top: 1.5vw;
+    left: 40vw;
+    width: 50vw;
+}
+
+#imageContainer {
+    display: grid;
+    grid-template-columns: 10% 10%;
+    grid-template-rows: 10%;
+    width: 100vw;
+}
+
+#container > img {
+    width: 10vw;
+    height: auto;
+    top: 80%;
+    left: 66%;
+}
+
+#textContainer > h1 {
+    position: absolute;
+    top: -18%;
+    left: -1%;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 3vw;
+    color: white;
+}
+
+#textContainer > h2 {
+    position: absolute;
+    top: 27%;
+    left: -1%;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 2vw;
+    font-weight: lighter;
+    color: #9FDAFF;
+}
+
+#links li {
+    list-style-type: none;
+    display: inline;
+}
+
+#links a {
+    color:white;
+    display: inline-block;
+    padding: 1vw 2vw;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1.25vw;
+    background: radial-gradient(#0036bf, #00237F);
+    border-radius: 10px;
+    text-decoration: none;
+    
+}
+
+div, li {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1.25vw;
+    color:#00237F;
+}
+
+h3 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1.5vw;
+    color: #00237F;
+}
+
+img {
+    display: inline;
+}
