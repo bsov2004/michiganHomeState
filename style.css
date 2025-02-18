@@ -1,10 +1,12 @@
+/*Header and Nav*/
+body {
+    border:#001750 2px solid;
+}
 #container {
     position: relative;
-    width: 100vw;
     height: 7vw;
-    border: 1px green solid;
     background-color: #00237F;
-    padding: 5px;
+    padding: 0px;
 }
 
 #textContainer {
@@ -15,23 +17,22 @@
 
 #links {
     position: absolute;
-    top: 1.5vw;
-    left: 40vw;
+    top: 1vw;
+    left: 55vw;
     width: 50vw;
 }
 
-#imageContainer {
-    display: grid;
-    grid-template-columns: 10% 10%;
-    grid-template-rows: 10%;
-    width: 100vw;
-}
-
-#container > img {
+#container img {
+    display: block;
     width: 10vw;
     height: auto;
     top: 80%;
     left: 66%;
+}
+
+#container img:hover {
+    transform: scale(1.01);
+    box-shadow: 0px 0px 10px #001750;
 }
 
 #textContainer > h1 {
@@ -70,18 +71,170 @@
     
 }
 
-div, li {
+#links a:hover {
+    transform: scale(1.1);
+    box-shadow: 0px 0px 10px #001750;
+    font-weight: bold;
+}
+/*Section*/
+#imageContainer, #imageContainerTwo {
+    display: grid;
+    grid-template-columns: auto auto;
+    width: 75vw;
+}
+
+#imageContainer img {
+    display: block;
+    height: 24.35vw;
+}
+ #imageContainerTwo img {
+    display: block;
+    height: 23.075vw;
+ }
+
+div, li, p, td, th {
     font-family: Arial, Helvetica, sans-serif;
     font-size: 1.25vw;
     color:#00237F;
 }
 
-h3 {
-    font-family: Arial, Helvetica, sans-serif;
-    font-size: 1.5vw;
-    color: #00237F;
+p {
+    padding: 15px 10px;
+    margin: 0px;
+    line-height: 150%;
 }
 
-img {
-    display: inline;
+h3 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 2vw;
+    background: linear-gradient(#00237F, #0036bf);
+    color: white;
+    padding: 20px 10px;
+    margin: 0px;
+}
+
+section {
+    display: grid;
+    width: 75vw;
+    align-content: start;
+}
+
+#sectionGridContainer, main {
+    display: grid;
+    grid-template-columns: 75vw 25vw;
+}
+
+#headerImg {
+    display:block;
+    width: 75vw;
+}
+
+section p {
+
+}
+/*Aside*/
+#landmarks img {
+    display: block;
+    width: 22.7vw;
+    border: 4px solid #00237F;
+    
+}
+
+aside h2 {
+    padding: 20px 5px 10px 5px;
+    margin: 0px;
+    text-align: center;
+    width: 22.6vw;
+    font-size: 2vw;
+    background: linear-gradient(#0036bf, #00237F);
+    color: white;
+
+}
+
+aside p {
+    background-color: #0036bf;
+    color: white;
+    padding: 5px;
+    width: 22.6vw;
+}
+
+aside h3 {
+    padding: 5px;
+    width: 22.6vw;
+    font-size: 1.5vw;
+}
+
+aside li {
+    width: 20vw;
+    line-height: 150%;
+    margin-bottom: 1vw;
+}
+
+aside table {
+    width: 21.5vw;
+    margin: 5% 4%;
+}
+
+aside th, td {
+    line-height: 150%;
+    border:#9FDAFF 2px solid;
+}
+
+/*Form*/
+
+.form img {
+    display: block;
+    width: 20vw;
+    float: right;
+}
+
+.form p {
+    color: #001750;
+    font-weight: bold;
+    text-align: right;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    margin-left: 20vw;
+    
+}
+
+label {
+    margin-top: 10px;
+}
+
+input, textarea {
+    width: 30vw;
+    margin: 5px 2px;
+    border: #00237F 2px solid;
+    border-radius: 5px;
+    box-shadow: 3px 3px 3px #00237F;
+}
+
+::placeholder {
+    color: #52a5d8;
+}
+
+input {
+    height: 1.5vw;
+}
+
+input[type=submit] {
+    width: 5vw;
+    height: 2vw;
+    margin: 1vw 1vw 2vw;
+    background: radial-gradient(#cbebff, #52a5d8);
+    color:#001750;
+    border-color: #52a5d8;
+    font-weight: bold;
+    border-radius: 5px;
+    box-shadow: 0px 0px 5px #001750;
+    font-size: medium;
+    font-variant: small-caps;
+}
+
+input[type=submit]:hover {
+    transform: scale(1.1);
 }
