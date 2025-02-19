@@ -30,27 +30,40 @@
     </header>
     <section>
         <div class="form">
-            <img src="michiganImages\51NpmnKZIdL.jpg" alt="Michigan Cartoon">
+            <img src="michiganImages\51NpmnKZIdL.jpg" id="form" alt="Michigan Cartoon">
             <p>Please, take a moment to fill out this form!</p>
-            <form action="formResults.html" method="GET" target="_blank">
-                <label id="firstName">First Name:</label>
+            <form action="formResult" method="GET" target="_blank" onsubmit="return validateEmail()">
+                <label for="firstName">First Name:</label>
                 <input name="firstName" id="firstName" placeholder="My first name is...">
 
-                <label id="lastName">Last Name:</label>
+                <label for="lastName">Last Name:</label>
                 <input name="lastName" id="lastName" placeholder="My last name is...">
 
-                <label id="email">Email Address:</label>
-                <input type="email" name="email" id="email" placeholder="example@gmail.com">
+                <label for="email">Email Address:</label>
+                <input type="email" name="email" id="email" placeholder="example@gmail.com" required>
 
-                <label id="emailAgain">Confirm Email Address:</label>
-                <input type="email" name="emailAgain" id="emailAgain" placeholder="example@gmail.com">
+                <label for="confemail">Confirm Email Address:</label>
+                <input type="email" name="confemail" id="confemail" placeholder="Confirm email">
 
-                <label id="questions">Any Questions?</label>
+                <label for="questions">Any Questions?</label>
                 <textarea name="questions" id="questions" placeholder="Write questions here..." rows="5" cols="8"></textarea>
 
                 <input type="submit">
             </form>
         </div>
     </section>
+    </section>
+    <script type="text/javascript">
+        function validateEmail() {
+            let email = document.getElementById("email").value;
+            let confemail = document.getElementById("confemail").value;
+            if (email != confemail) {
+                alert("The emails do not match.");
+                return false;
+            } else {
+                return true;
+            }
+        }
+    </script>
 </body>
 </html>
