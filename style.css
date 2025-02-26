@@ -1,6 +1,7 @@
 /*Header and Nav*/
 body {
     border:#001750 2px solid;
+    width: 98.4vw;
 }
 #container {
     position: relative;
@@ -135,7 +136,7 @@ section p {
 /*Aside*/
 #landmarks img {
     display: block;
-    width: 22.7vw;
+    width: 23vw;
     border: 4px solid #00237F;
     
 }
@@ -144,7 +145,7 @@ aside h2 {
     padding: 20px 5px 10px 5px;
     margin: 0px;
     text-align: center;
-    width: 22.6vw;
+    width: 22.9vw;
     font-size: 2vw;
     background: linear-gradient(#0036bf, #00237F);
     color: white;
@@ -155,12 +156,12 @@ aside p {
     background-color: #0036bf;
     color: white;
     padding: 5px;
-    width: 22.6vw;
+    width: 22.9vw;
 }
 
 aside h3 {
     padding: 5px;
-    width: 22.6vw;
+    width: 22.9vw;
     font-size: 1.5vw;
 }
 
